@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Affirmative Resolution of Foreman's Question 1.5 on Borel Reducibility of Topological Conjugacy for Structurally Stable Conjugacy Classes in Lean 4"
+authors:
+  - alias: sntntHb
+repository-code: "https://github.com/sntntHb/foreman-q1-5-structurally-stable-borel-lean4"
+license: MIT
+date-released: 2026-12-04
+keywords:
+  - descriptive-set-theory
+  - borel-reducibility
+  - topological-conjugacy
+  - structural-stability
+  - lean4
+references:
+  - type: article
+    title: "Open questions in descriptive set theory and dynamical systems"
+    authors:
+      - family-names: Buzzi
+        given-names: Jerome
+      - family-names: Chandgotia
+        given-names: Nishant
+      - family-names: Foreman
+        given-names: Matthew
+      - family-names: Gao
+        given-names: Su
+      - family-names: Garcia-Ramos
+        given-names: Felipe
+      - family-names: Gorodetski
+        given-names: Anton
+      - family-names: Le Maitre
+        given-names: Francois
+      - family-names: Rodriguez-Hertz
+        given-names: Federico
+      - family-names: Sabok
+        given-names: Marcin
+    year: 2023
+    identifiers:
+      - type: arxiv
+        value: "2305.00248"

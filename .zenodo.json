@@ -1,0 +1,27 @@
+{
+  "title": "Affirmative Resolution of Foreman's Question 1.5 on Borel Reducibility of Topological Conjugacy for Diffeomorphisms Conjugate to Structurally Stable Maps (arXiv:2305.00248 in Lean 4)",
+  "upload_type": "software",
+  "description": "Self-contained Lean 4 (v4.36.0, zero external imports) formalization and independent Python verification suite resolving Question 1.5 (Foreman) from Buzzi, Chandgotia, Foreman, Gao, Garcia-Ramos, Gorodetski, Le Maitre, Rodriguez-Hertz, and Sabok, Open questions in descriptive set theory and dynamical systems (arXiv:2305.00248, lines 114-115) in the affirmative: C is Borel in Diff^r(M) and topological conjugacy E on C is Borel reducible to equality.",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "descriptive set theory",
+    "Borel reducibility",
+    "topological conjugacy",
+    "structural stability",
+    "diffeomorphisms",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2305.00248",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    }
+  ]
+}
