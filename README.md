@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4267](https://img.shields.io/badge/unsolved--science-PR%20%234267-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4267)
 
 This repository resolves in the affirmative **Question 1.5 (Foreman)** from Jérôme Buzzi, Nishant Chandgotia, Matthew Foreman, Su Gao, Felipe García-Ramos, Anton Gorodetski, François Le Maître, Federico Rodríguez-Hertz, and Marcin Sabok, *Open questions in descriptive set theory and dynamical systems* ([arXiv:2305.00248](https://arxiv.org/abs/2305.00248), Section 1.1.1, lines 114–115):
 
