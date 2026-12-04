@@ -1,5 +1,6 @@
 # Affirmative Resolution of Foreman's Question 1.5 (`FORM-21805`)
 
+[![Verify Lean 4](https://github.com/sntntHb/foreman-q1-5-structurally-stable-borel-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/foreman-q1-5-structurally-stable-borel-lean4/actions/workflows/verify.yml)
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4267](https://img.shields.io/badge/unsolved--science-PR%20%234267-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4267)
